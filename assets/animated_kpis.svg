@@ -59,24 +59,24 @@
   <g transform="translate(5, 5)" class="card-1">
     <rect width="200" height="135" rx="10" fill="url(#cardBg)" stroke="url(#accent1)" stroke-width="1.6"/>
     <text x="16" y="32" class="kpi-title">TerminalBench</text>
-    <text x="16" y="70" class="kpi-value" fill="#00f2fe">L3 &amp; L4</text>
-    <text x="16" y="96" class="kpi-sub">Engineering Contributor</text>
+    <text x="16" y="70" class="kpi-value" fill="#00f2fe">TB 3/4/5</text>
+    <text x="16" y="96" class="kpi-sub">&amp; CompactBench Architect</text>
     <circle cx="21" cy="116" r="3.5" fill="#38d39f">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="32" y="120" fill="#38d39f" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">Deterministic QC</text>
+    <text x="32" y="120" fill="#38d39f" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">45+ STEM &amp; DE Envs</text>
   </g>
 
   <!-- Card 2 -->
   <g transform="translate(217, 5)" class="card-2">
     <rect width="200" height="135" rx="10" fill="url(#cardBg)" stroke="url(#accent2)" stroke-width="1.6"/>
-    <text x="16" y="32" class="kpi-title">Red-Team Precision</text>
-    <text x="16" y="70" class="kpi-value" fill="#ff5858">100%</text>
-    <text x="16" y="96" class="kpi-sub">Stumped Frontier LLMs</text>
+    <text x="16" y="32" class="kpi-title">Upstream Open Source</text>
+    <text x="16" y="70" class="kpi-value" fill="#ff5858">4 PRs</text>
+    <text x="16" y="96" class="kpi-sub">Iceberg · Harbor · Inspect</text>
     <circle cx="21" cy="116" r="3.5" fill="#f857a6">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" begin="0.3s"/>
     </circle>
-    <text x="32" y="120" fill="#f857a6" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">20+ Golden Rubrics</text>
+    <text x="32" y="120" fill="#f857a6" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">2x Iceberg Approved</text>
   </g>
 
   <!-- Card 3 -->
@@ -88,18 +88,18 @@
     <circle cx="21" cy="116" r="3.5" fill="#38f9d7">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" begin="0.6s"/>
     </circle>
-    <text x="32" y="120" fill="#38f9d7" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">CSCD Mart Cluster</text>
+    <text x="32" y="120" fill="#38f9d7" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">Ex-Google Data Eng</text>
   </g>
 
   <!-- Card 4 -->
   <g transform="translate(641, 5)" class="card-4">
     <rect width="200" height="135" rx="10" fill="url(#cardBg)" stroke="url(#accent4)" stroke-width="1.6"/>
-    <text x="16" y="32" class="kpi-title">Data Lineage &amp; MDM</text>
-    <text x="16" y="70" class="kpi-value" fill="#fee140">90K+</text>
-    <text x="16" y="96" class="kpi-sub">Global Cloud Records</text>
+    <text x="16" y="32" class="kpi-title">Interactive Demos</text>
+    <text x="16" y="70" class="kpi-value" fill="#fee140">13 Live</text>
+    <text x="16" y="96" class="kpi-sub">GitHub Pages Studios</text>
     <circle cx="21" cy="116" r="3.5" fill="#fee140">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" begin="0.9s"/>
     </circle>
-    <text x="32" y="120" fill="#fee140" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">12K+ Deprecated/Yr</text>
+    <text x="32" y="120" fill="#fee140" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">12 Kits · 12 Gists</text>
   </g>
 </svg>

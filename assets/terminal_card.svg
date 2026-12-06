@@ -78,7 +78,7 @@
 
   <!-- Terminal Title with Live Status Badge -->
   <g transform="translate(425, 25)">
-    <text text-anchor="middle" class="title-text">faisal@terminal-bench-l4: ~ (zsh — 80x25)</text>
+    <text text-anchor="middle" class="title-text">faisal@terminal-bench-5: ~ (zsh — 80x25)</text>
   </g>
   <g transform="translate(730, 15)">
     <circle cx="0" cy="7" r="4" fill="#38d39f" filter="url(#glowCyan)">
@@ -88,46 +88,46 @@
   </g>
 
   <!-- Line 1: Command Prompt -->
-  <text x="25" y="68" class="prompt">faisal@turing-eval-node:~$</text>
-  <text x="260" y="68" class="command">terminal-bench --tier=l3,l4 --suite=harbor-framework --mode=live</text>
+  <text x="25" y="68" class="prompt">faisal@eval-node:~$</text>
+  <text x="215" y="68" class="command">tbeval run --tier=tb3,tb4,tb5 --compactbench --network=none</text>
 
   <!-- Line 2: Divider -->
   <text x="25" y="90" fill="#212b3d" font-family="monospace" font-size="12">────────────────────────────────────────────────────────────────────────────────────────</text>
 
   <!-- Line 3: System / Role -->
   <text x="25" y="114" class="key">CORE PROFILE</text>
-  <text x="175" y="114" class="val">:: Mohammed Al Faisal Sharif (@faisal37990)</text>
+  <text x="175" y="114" class="val">:: Mohammed Al Faisal Sharif (@faisal37990) · Mercor · Turing · Ex-Google</text>
 
   <!-- Line 4: Specialization -->
   <text x="25" y="138" class="key">SPECIALIZATION</text>
-  <text x="175" y="138" class="highlight">:: TerminalBench Level 3 &amp; 4 Engineering Contributor</text>
+  <text x="175" y="138" class="highlight">:: TerminalBench 3/4/5 &amp; CompactBench · AI Evaluation &amp; Sandboxing</text>
 
   <!-- Line 5: Domains -->
-  <text x="25" y="162" class="key">AI TRAINING &amp; EVAL</text>
-  <text x="175" y="162" class="val">:: Frontier LLM SFT • Multi-Turn Rubric Engineering • Golden Solutions</text>
+  <text x="25" y="162" class="key">UPSTREAM OSS</text>
+  <text x="175" y="162" class="val">:: Apache Iceberg (#4630, #4631 Approved) • Harbor (#4666) • Inspect AI (#7033)</text>
 
   <!-- Line 6: Cloud Platform -->
-  <text x="25" y="186" class="key">CLOUD DATA DWH</text>
-  <text x="175" y="186" class="val">:: GCP BigQuery • Google Workflows • Data Nexus (Piper) • Looker / PLX</text>
+  <text x="25" y="186" class="key">LAKEHOUSE &amp; DWH</text>
+  <text x="175" y="186" class="val">:: GCP BigQuery • Apache Iceberg • Debezium CDC SCD2 • dbt • Looker/PLX</text>
 
   <!-- Line 7: Infrastructure -->
-  <text x="25" y="210" class="key">CONTAINERS &amp; K8S</text>
-  <text x="175" y="210" class="val">:: CNCF Harbor Registry • Docker Sandboxes • Kubernetes Jobs • POSIX Bash</text>
+  <text x="25" y="210" class="key">SANDBOXES &amp; MCP</text>
+  <text x="175" y="210" class="val">:: CNCF Harbor • Docker (--network none) • Kubernetes • FDE MCP Gateways</text>
 
   <!-- Line 8: Metrics -->
   <text x="25" y="234" class="key">PROVEN IMPACT</text>
-  <text x="175" y="234" class="cyan">:: 100% Red-Team Catch Rate</text>
-  <text x="420" y="234" class="val">|</text>
-  <text x="435" y="234" class="highlight">-35% Latency (BigQuery)</text>
-  <text x="660" y="234" class="val">|</text>
-  <text x="675" y="234" class="accent">90K+ MDM</text>
+  <text x="175" y="234" class="cyan">:: 45+ Frontier Envs</text>
+  <text x="365" y="234" class="val">|</text>
+  <text x="380" y="234" class="highlight">-35% BigQuery Latency</text>
+  <text x="585" y="234" class="val">|</text>
+  <text x="600" y="234" class="accent">13 Live Web Studios</text>
 
   <!-- Line 9: Divider -->
   <text x="25" y="256" fill="#212b3d" font-family="monospace" font-size="12">────────────────────────────────────────────────────────────────────────────────────────</text>
 
   <!-- Line 10: Active Execution Prompt with Blinking Cursor -->
-  <text x="25" y="280" class="prompt">faisal@turing-eval-node:~$</text>
-  <text x="260" y="280" class="command">pytest eval_suite/ --level=4 --adversarial --assert-golden</text>
+  <text x="25" y="280" class="prompt">faisal@eval-node:~$</text>
+  <text x="215" y="280" class="command">pytest eval_suite/ --tb5 --4way-controls --assert-deterministic</text>
   <rect x="740" y="267" width="8.5" height="15" fill="#00f2fe" class="cursor"/>
 
   <!-- Line 11: Live Status Chips with Blinking LEDs -->
@@ -135,17 +135,17 @@
     <circle cx="4" cy="-4" r="3.5" fill="#38d39f">
       <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
     </circle>
-    <text x="14" y="0" fill="#38d39f" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700">LEVEL 3: PASSED</text>
+    <text x="14" y="0" fill="#38d39f" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700">TB 3/4/5: PASSED</text>
 
-    <circle cx="165" cy="-4" r="3.5" fill="#00f2fe">
+    <circle cx="170" cy="-4" r="3.5" fill="#00f2fe">
       <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite" begin="0.3s"/>
     </circle>
-    <text x="175" y="0" fill="#00f2fe" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700">LEVEL 4: PASSED</text>
+    <text x="180" y="0" fill="#00f2fe" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700">ICEBERG OSS: APPROVED</text>
 
-    <circle cx="325" cy="-4" r="3.5" fill="#f857a6">
+    <circle cx="365" cy="-4" r="3.5" fill="#f857a6">
       <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite" begin="0.6s"/>
     </circle>
-    <text x="335" y="0" fill="#f857a6" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700">100% RED-TEAM RESILIENT</text>
+    <text x="375" y="0" fill="#f857a6" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700">4-WAY CONTROLS: 100%</text>
 
     <circle cx="560" cy="-4" r="3.5" fill="#fee140">
       <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite" begin="0.9s"/>
