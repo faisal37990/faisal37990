@@ -40,6 +40,9 @@ Roles: AI Evaluation Engineer (Mercor, Turing) | TerminalBench 3/4/5 & CompactBe
     <a href="https://faisal37990.github.io/pipeline-diagnostic-studio/" target="_blank">
       <img src="https://img.shields.io/badge/Live%20App-Pipeline%20Diagnostic%20Studio-34D399?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Pipeline Diagnostic Studio"/>
     </a>
+    <a href="https://faisal37990.github.io/awesome-terminalbench-eval-patterns/" target="_blank">
+      <img src="https://img.shields.io/badge/Live%20Handbook-TerminalBench%20Patterns-EC4899?style=for-the-badge&logo=readthedocs&logoColor=white" alt="TerminalBench Patterns Handbook"/>
+    </a>
     <a href="https://linkedin.com/in/mohammedalfaisal-sharif/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
@@ -96,7 +99,8 @@ Roles: AI Evaluation Engineer (Mercor, Turing) | TerminalBench 3/4/5 & CompactBe
 
 - **Upstream PR — [`harbor-framework/harbor#4666`](https://github.com/harbor-framework/harbor/pull/4666)** (`Fixes #4657`, **17/17 CI green**): Terminates lingering Linux container processes when `DockerEnvironment._compose_exec` times out or is cancelled by `Trial`, preventing timed-out agents from mutating workspaces during verification.
 - **Upstream PR — [`apache/iceberg-python#4630`](https://github.com/apache/iceberg-python/pull/4630)** (`Closes #4625`, **20/20 CI green**): Skips already-deleted manifest lists and manifests (`FileNotFoundError`) during `MetastoreCatalog.purge_table` and `delete_data_files` so eager catalog cleanup never aborts remaining table file purges.
-- **Public Engineering Gists (8):** [Worst-Ratio Verifier Harness](https://gist.github.com/faisal37990/57eccb2e85fb705da32119b10840b5f7) · [CompactBench Fidelity Audit](https://gist.github.com/faisal37990/078874d194f7278b58dfa4e04f0c485a) · [BigQuery FinOps Guard SQL](https://gist.github.com/faisal37990/8558da5fb8f3347e569c14f684e5caf6) · [Zero-Network Harbor Runner](https://gist.github.com/faisal37990/e9a52e65d324bb1e0831f4527f4b998a) · [Debezium BigQuery SCD2 Merge](https://gist.github.com/faisal37990/d1d2050323a3a14c7f8591965bedf851) · [MCP Tool Policy & Circuit Breaker](https://gist.github.com/faisal37990/74b88259bdcbeb186119433dd1773f01) · [LLM-Judge Calibration Auditor](https://gist.github.com/faisal37990/5fd90d25a3a35d5e5ad5efc3007054d9) · [Warehouse Schema-Evolution Gate](https://gist.github.com/faisal37990/460e12365899ddcade56f1d778b913af)
+- **Engineering Deep-Dive Articles:** [Why Killing `docker exec` Leaves Timed-Out AI Agents Running](https://faisal37990.github.io/articles/harbor-docker-timeout-cleanup.html) · [Designing Frontier-Stumping TerminalBench 5 Environments](https://faisal37990.github.io/articles/terminalbench-5-four-way-controls.html) · [CompactBench: Context Compaction Without Silent Drift](https://faisal37990.github.io/articles/compactbench-context-fidelity.html)
+- **Public Engineering Gists (10):** [Worst-Ratio Verifier](https://gist.github.com/faisal37990/57eccb2e85fb705da32119b10840b5f7) · [CompactBench Audit](https://gist.github.com/faisal37990/078874d194f7278b58dfa4e04f0c485a) · [BigQuery FinOps SQL](https://gist.github.com/faisal37990/8558da5fb8f3347e569c14f684e5caf6) · [Zero-Network Harbor Runner](https://gist.github.com/faisal37990/e9a52e65d324bb1e0831f4527f4b998a) · [Debezium BigQuery SCD2](https://gist.github.com/faisal37990/d1d2050323a3a14c7f8591965bedf851) · [MCP Policy Guard](https://gist.github.com/faisal37990/74b88259bdcbeb186119433dd1773f01) · [LLM-Judge Calibration](https://gist.github.com/faisal37990/5fd90d25a3a35d5e5ad5efc3007054d9) · [Schema-Evolution Gate](https://gist.github.com/faisal37990/460e12365899ddcade56f1d778b913af) · [Roache GCI Verifier](https://gist.github.com/faisal37990/47873ceff221c1deb4e6ff0839a160c2) · [Iceberg Purge Guard](https://gist.github.com/faisal37990/4a7077eaa396f32fe907e7cc61d3195c)
 
 ---
 
