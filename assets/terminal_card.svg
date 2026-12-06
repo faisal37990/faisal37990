@@ -120,7 +120,7 @@
   <text x="365" y="234" class="val">|</text>
   <text x="380" y="234" class="highlight">-35% BigQuery Latency</text>
   <text x="585" y="234" class="val">|</text>
-  <text x="600" y="234" class="accent">14 Live Web Studios</text>
+  <text x="600" y="234" class="accent">15 Live Web Studios</text>
 
   <!-- Line 9: Divider -->
   <text x="25" y="256" fill="#212b3d" font-family="monospace" font-size="12">────────────────────────────────────────────────────────────────────────────────────────</text>
