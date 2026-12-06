@@ -104,7 +104,7 @@
 
   <!-- Line 5: Domains -->
   <text x="25" y="162" class="key">UPSTREAM OSS</text>
-  <text x="175" y="162" class="val">:: Iceberg (#4630/#4631) • Harbor (#4666) • Inspect AI (#7033/#7036) • SQLMesh (#6326)</text>
+  <text x="175" y="162" class="val">:: Iceberg (#4630/#4631) • Harbor (#4666) • Inspect (#7033/#7036) • SQLMesh • Dask</text>
 
   <!-- Line 6: Cloud Platform -->
   <text x="25" y="186" class="key">LAKEHOUSE &amp; DWH</text>

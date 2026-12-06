@@ -71,8 +71,8 @@
   <g transform="translate(217, 5)" class="card-2">
     <rect width="200" height="135" rx="10" fill="url(#cardBg)" stroke="url(#accent2)" stroke-width="1.6"/>
     <text x="16" y="32" class="kpi-title">Upstream Open Source</text>
-    <text x="16" y="70" class="kpi-value" fill="#ff5858">6 PRs</text>
-    <text x="16" y="96" class="kpi-sub">Iceberg·Harbor·Inspect·SQLMesh</text>
+    <text x="16" y="70" class="kpi-value" fill="#ff5858">7 PRs</text>
+    <text x="16" y="96" class="kpi-sub">Iceberg·Harbor·Inspect·Dask</text>
     <circle cx="21" cy="116" r="3.5" fill="#f857a6">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" begin="0.3s"/>
     </circle>
