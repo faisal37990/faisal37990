@@ -95,11 +95,11 @@
   <g transform="translate(641, 5)" class="card-4">
     <rect width="200" height="135" rx="10" fill="url(#cardBg)" stroke="url(#accent4)" stroke-width="1.6"/>
     <text x="16" y="32" class="kpi-title">Interactive Demos</text>
-    <text x="16" y="70" class="kpi-value" fill="#fee140">24 Live</text>
+    <text x="16" y="70" class="kpi-value" fill="#fee140">25 Live</text>
     <text x="16" y="96" class="kpi-sub">GitHub Pages Studios</text>
     <circle cx="21" cy="116" r="3.5" fill="#fee140">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" begin="0.9s"/>
     </circle>
-    <text x="32" y="120" fill="#fee140" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">23 Kits · 30 Gists</text>
+    <text x="32" y="120" fill="#fee140" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">24 Kits · 31 Gists</text>
   </g>
 </svg>
