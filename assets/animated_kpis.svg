@@ -71,8 +71,8 @@
   <g transform="translate(217, 5)" class="card-2">
     <rect width="200" height="135" rx="10" fill="url(#cardBg)" stroke="url(#accent2)" stroke-width="1.6"/>
     <text x="16" y="32" class="kpi-title">Upstream Open Source</text>
-    <text x="16" y="70" class="kpi-value" fill="#ff5858">14 PRs</text>
-    <text x="16" y="96" class="kpi-sub">10 Tier-1 OSS Repositories</text>
+    <text x="16" y="70" class="kpi-value" fill="#ff5858">15 PRs</text>
+    <text x="16" y="96" class="kpi-sub">11 Tier-1 OSS Repositories</text>
     <circle cx="21" cy="116" r="3.5" fill="#f857a6">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" begin="0.3s"/>
     </circle>
@@ -95,11 +95,11 @@
   <g transform="translate(641, 5)" class="card-4">
     <rect width="200" height="135" rx="10" fill="url(#cardBg)" stroke="url(#accent4)" stroke-width="1.6"/>
     <text x="16" y="32" class="kpi-title">Interactive Demos</text>
-    <text x="16" y="70" class="kpi-value" fill="#fee140">28 Live</text>
+    <text x="16" y="70" class="kpi-value" fill="#fee140">29 Live</text>
     <text x="16" y="96" class="kpi-sub">GitHub Pages Studios</text>
     <circle cx="21" cy="116" r="3.5" fill="#fee140">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" begin="0.9s"/>
     </circle>
-    <text x="32" y="120" fill="#fee140" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">27 Kits · 37 Gists</text>
+    <text x="32" y="120" fill="#fee140" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600">28 Kits · 39 Gists</text>
   </g>
 </svg>
