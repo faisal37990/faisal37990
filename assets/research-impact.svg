@@ -41,11 +41,11 @@
     <!-- 3 Live Animated KPI Stat Boxes -->
     <g transform="translate(24, 74)">
       <rect x="0" y="0" width="168" height="72" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.6"/>
-      <text x="84" y="34" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">23+ PRs</text>
+      <text x="84" y="34" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">43+ PRs</text>
       <text x="84" y="56" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">Tbench-AI Ecosystem</text>
 
       <rect x="184" y="0" width="168" height="72" rx="10" fill="#082f49" stroke="#00f2fe" stroke-opacity="0.6"/>
-      <text x="268" y="34" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#34d399">16+ Merged</text>
+      <text x="268" y="34" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#34d399">20+ Merged</text>
       <text x="268" y="56" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">Zero CI Failures</text>
 
       <rect x="368" y="0" width="168" height="72" rx="10" fill="#1f1135" stroke="#a855f7" stroke-opacity="0.6"/>
