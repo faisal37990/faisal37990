@@ -6,15 +6,15 @@
 
 <div align="center">
   <a href="https://github.com/faisal37990">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=850&color=38BDF8&center=true&vCenter=true&multiline=false&width=960&height=42&lines=Terminal+Bench+3+%2F+4+%2F+5+Architect+%40+Mercor+%26+Turing;Frontier+AI+Evaluation%2C+Post-Training+%26+Adversarial+Red-Teaming;Ex-Google+Senior+Data+Warehousing+Engineer+(BigQuery+%2F+Piper+%2F+PLX);Mechanical+%26+Aerospace+STEM+Research+%C3%97+Sandboxed+Docker%2FHarbor+Verifiers" alt="Animated Typing Headline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=850&color=38BDF8&center=true&vCenter=true&multiline=false&width=980&height=42&lines=Terminal+Bench+3+%2F+4+%2F+4.1+%2F+5+Architect+%40+Mercor+%26+Turing;Frontier+AI+Evaluation%2C+Post-Training+%26+Adversarial+Red-Teaming;Ex-Google+Senior+Data+Warehousing+Engineer+(BigQuery+%2F+Piper+%2F+PLX);Mechanical+%26+Aerospace+STEM+Research+%C3%97+Sandboxed+Docker%2FHarbor+Verifiers" alt="Animated Typing Headline" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Mercor-Terminal_Bench_4_%26_5-6366F1?style=for-the-badge&logo=probot&logoColor=white" alt="Mercor" />
-  <img src="https://img.shields.io/badge/Turing-45%2B_STEM_%26_TB_3%2F4_Envs-0284C7?style=for-the-badge&logo=openai&logoColor=white" alt="Turing" />
+  <img src="https://img.shields.io/badge/Mercor-Terminal_Bench_4%2C_4.1_%26_5-6366F1?style=for-the-badge&logo=probot&logoColor=white" alt="Mercor" />
+  <img src="https://img.shields.io/badge/Turing-45%2B_STEM_%26_TB_3%2F4%2F4.1_Envs-0284C7?style=for-the-badge&logo=openai&logoColor=white" alt="Turing" />
   <img src="https://img.shields.io/badge/Ex--Google-BigQuery_%26_Data_Warehousing-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Ex-Google" />
   <img src="https://img.shields.io/badge/Mechanical_%26_Physics-STEM_Research-F59E0B?style=for-the-badge&logo=wolfram&logoColor=060b19" alt="Mechanical and Physics Research" />
 </div>
@@ -57,8 +57,8 @@
 ```mermaid
 flowchart LR
     R["Mechanical & R&D Eng<br/>VTU B.E. · Mukunda Foods<br/>Prototyping · FMEA · Analytics"] --> G["Google (Motivity / Artech)<br/>Sr. SWE Data Warehousing<br/>BigQuery · Piper · Looker · PLX"]
-    G --> T["Turing<br/>AI Research & Eval Engineer<br/>45+ TerminalBench 3/4 STEM Envs"]
-    T --> M["Mercor<br/>AI Evaluation Engineer<br/>Terminal Bench 4 & 5 · 15+ Turn Evals"]
+    G --> T["Turing<br/>AI Research & Eval Engineer<br/>45+ TerminalBench 3/4/4.1 STEM Envs"]
+    T --> M["Mercor<br/>AI Evaluation Engineer<br/>Terminal Bench 4, 4.1 & 5 · 15+ Turn"]
     M --> O["Open-Source Ecosystem<br/>Tbench-AI · Apache Iceberg<br/>fsspec · Dask · PyData"]
     style R fill:#1c1917,stroke:#f59e0b,color:#fef3c7
     style G fill:#052e16,stroke:#34d399,color:#ecfdf5
@@ -74,7 +74,7 @@ flowchart LR
 ### Technical Skills & AI Evaluation Stack
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Terminal_Bench_3%2F4%2F5-0F172A?style=for-the-badge&logo=gnubash&logoColor=00f2fe" alt="Terminal Bench" />
+  <img src="https://img.shields.io/badge/Terminal_Bench_3%2F4%2F4.1%2F5-0F172A?style=for-the-badge&logo=gnubash&logoColor=00f2fe" alt="Terminal Bench" />
   <img src="https://img.shields.io/badge/LLM_Post--Training_%26_SFT-4C1D95?style=for-the-badge&logo=huggingface&logoColor=white" alt="LLM Post-Training and SFT" />
   <img src="https://img.shields.io/badge/Docker_%26_Harbor_Sandboxes-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker and Harbor" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />

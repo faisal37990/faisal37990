@@ -1,37 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" height="170" role="img" aria-label="Mechanical Engineering, Physics STEM Research, and AI Training Telemetry">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img" aria-label="Mechanical Engineering, Aerospace, Physics STEM Research and Open Source Contributions">
   <defs>
-    <linearGradient id="rbg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#071022"/>
-      <stop offset="50%" stop-color="#101833"/>
-      <stop offset="100%" stop-color="#081426"/>
+    <linearGradient id="resBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#17112b"/>
     </linearGradient>
-    <linearGradient id="rbar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f59e0b"/>
-      <stop offset="50%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="ossGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe"/>
       <stop offset="100%" stop-color="#a855f7"/>
     </linearGradient>
-    <style>
-      .gear { animation: rot 14s linear infinite; transform-origin: 54px 85px; }
-      @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    </style>
   </defs>
 
-  <rect x="8" y="6" width="1184" height="158" rx="14" fill="url(#rbg)" stroke="url(#rbar)" stroke-opacity="0.5" stroke-width="1.3"/>
-  <rect x="8" y="6" width="1184" height="4" rx="2" fill="url(#rbar)"/>
+  <!-- Left: Mechanical Engineering & Physics STEM Research -->
+  <g transform="translate(8, 8)">
+    <rect width="584" height="199" rx="16" fill="url(#resBg)" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.8"/>
+    <rect x="0" y="0" width="584" height="5" rx="2.5" fill="url(#amberGrad)"/>
+    <text x="24" y="36" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#fef3c7">MECHANICAL ENGINEERING &amp; PHYSICS RESEARCH</text>
+    <text x="24" y="56" font-family="Consolas, monospace" font-size="11" fill="#fcd34d">VTU B.E. Mechanical Eng · Mukunda Foods Robotics R&amp;D · Coupled STEM Benchmarks</text>
 
-  <!-- Animated Mechanical Gear / Physics Atom Emblem -->
-  <g class="gear" stroke="#f59e0b" stroke-width="2" fill="none">
-    <circle cx="54" cy="85" r="22" stroke-dasharray="6 4"/>
-    <circle cx="54" cy="85" r="11" stroke="#00f2fe"/>
-    <line x1="54" y1="56" x2="54" y2="63"/>
-    <line x1="54" y1="107" x2="54" y2="114"/>
-    <line x1="25" y1="85" x2="32" y2="85"/>
-    <line x1="76" y1="85" x2="83" y2="85"/>
+    <text x="24" y="88" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Robotics &amp; Automation R&amp;D: DoughBot &amp; PizzaBot prototyping, kinematics &amp; FMEA</text>
+    <text x="24" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Coupled Physics &amp; Thermo-Fluid Solvers: real experimental literature benchmarks</text>
+    <text x="24" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Aerospace / Mechanical ODE-PDE Verification: SI-consistent multi-constraint gates</text>
+
+    <!-- Animated pulsing wave line representing coupled PDE / physics solver -->
+    <path d="M 24 172 Q 74 156 124 172 T 224 172 T 324 172 T 424 172 T 560 172" fill="none" stroke="#f59e0b" stroke-width="2" stroke-opacity="0.85">
+      <animate attributeName="d" values="M 24 172 Q 74 156 124 172 T 224 172 T 324 172 T 424 172 T 560 172;M 24 172 Q 74 188 124 172 T 224 172 T 324 172 T 424 172 T 560 172;M 24 172 Q 74 156 124 172 T 224 172 T 324 172 T 424 172 T 560 172" dur="3.4s" repeatCount="indefinite"/>
+    </path>
   </g>
 
-  <text x="102" y="42" fill="#fbbf24" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="0.8">MECHANICAL ENGINEERING, AEROSPACE &amp; PHYSICS RESEARCH  ×  FRONTIER AI TRAINING</text>
-  <text x="102" y="68" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700">B.E. (Visvesvaraya Technological University)  ·  R&amp;D Engineer @ Mukunda Foods (DoughBot &amp; PizzaBot)  ·  STEM Eval @ Turing</text>
-  <text x="102" y="94" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="12.5">• Authored 45+ frontier TerminalBench 3 &amp; 4 environments spanning Mechanical/Aerospace Engineering, Physics, and Data Engineering.</text>
-  <text x="102" y="114" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="12.5">• Led hardware R&amp;D prototyping, FMEA, value analysis, reliability &amp; downtime analytics (reducing product dev cycle 15% QoQ, turnaround 30%).</text>
-  <text x="102" y="134" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="12.5">• Built deterministic 5-axis Python/JSON scientific verifiers &amp; adversarial STEM SFT datasets (100% stumping vs. baseline frontier models).</text>
+  <!-- Right: Upstream Open-Source & Tbench-AI Impact -->
+  <g transform="translate(608, 8)">
+    <rect width="584" height="199" rx="16" fill="url(#resBg)" stroke="#a855f7" stroke-width="1.5" stroke-opacity="0.8"/>
+    <rect x="0" y="0" width="584" height="5" rx="2.5" fill="url(#ossGrad)"/>
+    <text x="24" y="36" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#f3e8ff">OPEN-SOURCE &amp; TBENCH-AI CONTRIBUTIONS</text>
+    <text x="24" y="56" font-family="Consolas, monospace" font-size="11" fill="#c084fc">Tbench-AI (redbox · zero · relaybench) · Apache Iceberg · fsspec · Dask · PyData</text>
+
+    <!-- 3 Live Animated KPI Stat Boxes -->
+    <g transform="translate(24, 74)">
+      <rect x="0" y="0" width="168" height="72" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.6"/>
+      <text x="84" y="34" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">23+ PRs</text>
+      <text x="84" y="56" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">Tbench-AI Ecosystem</text>
+
+      <rect x="184" y="0" width="168" height="72" rx="10" fill="#082f49" stroke="#00f2fe" stroke-opacity="0.6"/>
+      <text x="268" y="34" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#34d399">16+ Merged</text>
+      <text x="268" y="56" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">Zero CI Failures</text>
+
+      <rect x="368" y="0" width="168" height="72" rx="10" fill="#1f1135" stroke="#a855f7" stroke-opacity="0.6"/>
+      <text x="452" y="34" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#f59e0b">6 Targets</text>
+      <text x="452" y="56" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">Z3 GPU &amp; MCP Sec</text>
+    </g>
+
+    <text x="24" y="176" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">Verified Kernels · MCP Firewall Detectors (RB011–RB016) · Multi-Agent Relay Suites</text>
+  </g>
 </svg>
