@@ -5,9 +5,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/faisal37990">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=850&color=38BDF8&center=true&vCenter=true&multiline=false&width=980&height=42&lines=Terminal+Bench+3+%2F+4+%2F+4.1+%2F+5+Architect+%40+Mercor+%26+Turing;Frontier+AI+Evaluation%2C+Post-Training+%26+Adversarial+Red-Teaming;Ex-Google+Senior+Data+Warehousing+Engineer+(BigQuery+%2F+Piper+%2F+PLX);Mechanical+%26+Aerospace+STEM+Research+%C3%97+Sandboxed+Docker%2FHarbor+Verifiers" alt="Animated Typing Headline" />
-  </a>
+  <img src="./assets/typing-headline.svg" alt="Animated Typing Headline: Terminal Bench 3, 4, 4.1, 5, Mercor, Turing, Ex-Google, STEM Research" width="100%" />
 </div>
 
 <br/>

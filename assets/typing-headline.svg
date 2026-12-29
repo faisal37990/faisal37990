@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Animated Typing Headline: Terminal Bench 3, 4, 4.1, 5, Mercor, Turing, Ex-Google, Mechanical STEM Research">
+  <defs>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071124"/>
+      <stop offset="50%" stop-color="#0f1d3a"/>
+      <stop offset="100%" stop-color="#141132"/>
+    </linearGradient>
+    <linearGradient id="pillStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <clipPath id="typeClip">
+      <rect x="64" y="8" width="0" height="36">
+        <animate attributeName="width" values="0;1070;1070;0;0;1070;1070;0;0;1070;1070;0;0;1070;1070;0" keyTimes="0;0.14;0.22;0.25;0.251;0.39;0.47;0.50;0.501;0.64;0.72;0.75;0.751;0.89;0.97;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="12" y="4" width="1176" height="44" rx="22" fill="url(#pillBg)" stroke="url(#pillStroke)" stroke-width="1.4" stroke-opacity="0.7"/>
+  <text x="38" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="18" font-weight="800" fill="#00f2fe">&gt;_</text>
+
+  <g clip-path="url(#typeClip)">
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#38bdf8" opacity="1">
+      Terminal Bench 3 / 4 / 4.1 / 5 Architect @ Mercor &amp; Turing · Frontier AI Evaluation
+      <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#a5b4fc" opacity="0">
+      LLM Post-Training, RLVR Verifiers &amp; Adversarial Red-Teaming · 15+ Turn Harbor Sandboxes
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#6ee7b7" opacity="0">
+      Ex-Google Senior Data Warehousing Engineer · BigQuery · Piper · Workflows · Looker · PLX
+      <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#fcd34d" opacity="0">
+      Mechanical &amp; Aerospace STEM Research × Coupled Physics Solvers · 23+ Tbench-AI PRs
+      <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;1;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <rect x="1146" y="15" width="10" height="22" rx="2" fill="#00f2fe">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
