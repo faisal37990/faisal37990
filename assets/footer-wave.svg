@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" height="110" role="presentation">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060b19"/>
+      <stop offset="50%" stop-color="#0f2347"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="fAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#4facfe" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="110" rx="14"/>
+    </clipPath>
+    <style>
+      .fw1 { animation: fdrift 8s ease-in-out infinite alternate; }
+      @keyframes fdrift {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-55px); }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="110" fill="url(#fGrad)"/>
+    <path class="fw1" d="M-40,35 C220,90 440,5 680,55 C920,105 1080,15 1280,50 L1280,120 L-40,120 Z" fill="url(#fAccent)"/>
+    <text x="600" y="68" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="0.4">Building reliable AI evaluation harnesses, cloud data pipelines &amp; open-source Python tooling</text>
+  </g>
+</svg>
