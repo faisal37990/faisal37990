@@ -87,6 +87,11 @@ flowchart LR
 
 ### Selected Upstream Open-Source Contributions
 
+#### AI Evaluation, Security Benchmarks & GPU Compilers
+- [`Tbench-AI/redbox#20`](https://github.com/Tbench-AI/redbox/pull/20) — Added `RB011` static detector for hidden argument coercion and default-value smuggling in MCP `inputSchema` fields (`default`, `const`, `examples`, `enum`) with SARIF 2.1.0 & zero-FP controls (`7/7` CI green).
+- [`Tbench-AI/zero#25`](https://github.com/Tbench-AI/zero/pull/25) — Added `--lang jax` (zero-dependency C++17 JAX/XLA FFI handler + `jax.ffi` caller) and `--lang cmake` (`find_package(TbenchZero)`) host binding generators in `zero bind`.
+- [`Tbench-AI/relaybench#34`](https://github.com/Tbench-AI/relaybench/pull/34) — Added `--topology multi_repo` microservice handoff support (isolated per-repo workdirs, `--network none` Docker bind mounts, per-repo SHA-256 locks) and the `microservice-schema-relay` 3-stage public reference suite.
+
 #### Lakehouse & Cloud Storage
 - [`apache/iceberg-python#4630`](https://github.com/apache/iceberg-python/pull/4630) & [`#4631`](https://github.com/apache/iceberg-python/pull/4631) — Safe `purge_table()` cleanup and eliminating deleted-only parent manifest-list bloat.
 - [`fsspec/gcsfs#1244`](https://github.com/fsspec/gcsfs/pull/1244) — GCS Hierarchical Namespace (HNS) `info()` and `mv()` cache consistency (`10/10` CI green).
