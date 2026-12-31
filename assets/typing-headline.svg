@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Animated Typing Headline: Terminal Bench 3, 4, 4.1, 5, Mercor, Turing, Ex-Google, Mechanical STEM Research">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Animated Typing Headline: Terminal Bench 3, 4, 4.1, 5, AI Evaluation, AI Training, Mercor, Turing, Ex-Google, Mechanical Engineering Research">
   <defs>
     <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#071124"/>
@@ -17,24 +17,24 @@
     </clipPath>
   </defs>
 
-  <rect x="12" y="4" width="1176" height="44" rx="22" fill="url(#pillBg)" stroke="url(#pillStroke)" stroke-width="1.4" stroke-opacity="0.7"/>
+  <rect x="12" y="4" width="1176" height="44" rx="22" fill="url(#pillBg)" stroke="url(#pillStroke)" stroke-width="1.4" stroke-opacity="0.75"/>
   <text x="38" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="18" font-weight="800" fill="#00f2fe">&gt;_</text>
 
   <g clip-path="url(#typeClip)">
-    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#38bdf8" opacity="1">
-      Terminal Bench 3 / 4 / 4.1 / 5 Architect @ Mercor &amp; Turing · Frontier AI Evaluation
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="16.5" font-weight="700" fill="#38bdf8" opacity="1">
+      Terminal Bench 3 / 4 / 4.1 / 5 Architect @ Mercor &amp; Turing · Frontier AI Evaluation &amp; Training
       <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
     </text>
-    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#a5b4fc" opacity="0">
-      LLM Post-Training, RLVR Verifiers &amp; Adversarial Red-Teaming · 15+ Turn Harbor Sandboxes
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="16.5" font-weight="700" fill="#a5b4fc" opacity="0">
+      LLM Post-Training, SFT Exemplars &amp; Adversarial Red-Teaming · 100% Stump Rate · 50+ Harbor Sandboxes
       <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
     </text>
-    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#6ee7b7" opacity="0">
-      Ex-Google Senior Data Warehousing Engineer · BigQuery · Piper · Workflows · Looker · PLX
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="16.5" font-weight="700" fill="#6ee7b7" opacity="0">
+      Ex-Google Senior Data Warehousing Engineer · BigQuery · Workflows · Piper · Looker · PLX (-35% Latency)
       <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
     </text>
-    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="17" font-weight="700" fill="#fcd34d" opacity="0">
-      Mechanical &amp; Aerospace STEM Research × Coupled Physics Solvers · 43+ Tbench-AI PRs
+    <text x="72" y="32" font-family="Consolas, 'Fira Code', monospace" font-size="16.5" font-weight="700" fill="#fcd34d" opacity="0">
+      Mechanical Engineering Research (VTU B.E. · FMEA · Robotics R&amp;D) × 63 Tbench-AI PRs (38 Merged)
       <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;1;0" keyTimes="0;0.249;0.25;0.499;0.50;0.749;0.75;0.99;0.995;1" dur="16s" repeatCount="indefinite"/>
     </text>
   </g>

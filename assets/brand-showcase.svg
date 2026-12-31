@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="255" viewBox="0 0 1200 255" role="img" aria-label="Core AI Evaluation and Engineering Impact across Mercor, Turing, and Ex-Google">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Core AI Evaluation, AI Training, and Cloud Data Engineering Impact across Mercor, Turing, and Google">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070d1f"/>
+      <stop offset="0%" stop-color="#060c1d"/>
       <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
     <linearGradient id="mercorBar" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -18,80 +18,157 @@
       <stop offset="66%" stop-color="#fbbc05"/>
       <stop offset="100%" stop-color="#34a853"/>
     </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
   </defs>
 
-  <!-- Card 1: MERCOR -->
+  <!-- CARD 1: MERCOR -->
   <g transform="translate(8, 8)">
-    <rect width="382" height="239" rx="16" fill="url(#cardBg)" stroke="#6366f1" stroke-width="1.5" stroke-opacity="0.8"/>
+    <rect width="382" height="284" rx="16" fill="url(#cardBg)" stroke="#6366f1" stroke-width="1.6" stroke-opacity="0.85"/>
     <rect x="0" y="0" width="382" height="6" rx="3" fill="url(#mercorBar)"/>
-    <circle cx="28" cy="36" r="11" fill="#312e81" stroke="#818cf8" stroke-width="1.5"/>
-    <text x="28" y="40" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#e0e7ff">M</text>
-    <text x="48" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800" fill="#e0e7ff">MERCOR</text>
-    <text x="48" y="51" font-family="Consolas, monospace" font-size="11" fill="#a5b4fc">AI Evaluation Engineer · Terminal Bench</text>
-    <rect x="256" y="24" width="110" height="22" rx="11" fill="#312e81" stroke="#818cf8" stroke-opacity="0.6"/>
-    <text x="311" y="39" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#c7d2fe">TB 4 / 4.1 / 5</text>
+    <!-- Animated Mercor Geometric M Crest -->
+    <g transform="translate(18, 20)">
+      <rect width="38" height="38" rx="10" fill="#2e2a72" stroke="#818cf8" stroke-width="1.5"/>
+      <path d="M9 28 L9 10 L19 21 L29 10 L29 28" fill="none" stroke="#e0e7ff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="19" cy="21" r="2.5" fill="#c084fc">
+        <animate attributeName="r" values="2;3.6;2" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="66" y="36" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#e0e7ff">MERCOR</text>
+    <text x="66" y="54" font-family="Consolas, monospace" font-size="10.5" fill="#a5b4fc">AI Evaluation Engineer · Nov 2026–Present</text>
+    <rect x="268" y="22" width="98" height="22" rx="11" fill="#312e81" stroke="#818cf8" stroke-opacity="0.7"/>
+    <text x="317" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#c7d2fe">TB 4 / 4.1 / 5</text>
 
-    <text x="20" y="84" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Architected Terminal Bench 4, 4.1 &amp; 5 tasks</text>
-    <text x="20" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 15+ turn autonomous coding &amp; CLI trajectories</text>
-    <text x="20" y="128" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Deterministic Docker/Harbor oracle verifiers</text>
-    <text x="20" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Red-teamed frontier reasoning &amp; tool loops</text>
+    <line x1="18" y1="70" x2="364" y2="70" stroke="#6366f1" stroke-opacity="0.28"/>
 
-    <text x="20" y="186" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">HARBOR VERIFIER RIGOR</text>
-    <text x="362" y="186" text-anchor="end" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#a5b4fc">100% DETERMINISTIC</text>
-    <rect x="20" y="196" width="342" height="8" rx="4" fill="#1e293b"/>
-    <rect x="20" y="196" width="342" height="8" rx="4" fill="url(#mercorBar)">
-      <animate attributeName="width" values="120;342;320;342" dur="4.5s" repeatCount="indefinite"/>
+    <text x="18" y="94" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Long-horizon Data Eng Terminal Bench 4, 4.1 &amp; 5</text>
+    <text x="18" y="116" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 15+ turn CDC, ACID lakehouse &amp; schema-drift tasks</text>
+    <text x="18" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Offline zero-network Docker/Harbor verifiers (0% flake)</text>
+    <text x="18" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 100% real recorded data · -40% false-positive passes</text>
+    <text x="18" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Adversarial shortcut QC · +30% acceptance velocity</text>
+
+    <!-- KPI badges row -->
+    <g transform="translate(18, 198)">
+      <rect x="0" y="0" width="108" height="32" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.5"/>
+      <text x="54" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#c7d2fe">15+ Turns</text>
+      <text x="54" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">TRAJECTORIES</text>
+
+      <rect x="118" y="0" width="108" height="32" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.5"/>
+      <text x="172" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#34d399">-40% FP</text>
+      <text x="172" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">GRADER RIGOR</text>
+
+      <rect x="236" y="0" width="110" height="32" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.5"/>
+      <text x="291" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#a855f7">0% Flake</text>
+      <text x="291" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">HARBOR ISOLATION</text>
+    </g>
+
+    <rect x="18" y="246" width="346" height="8" rx="4" fill="#1e293b"/>
+    <rect x="18" y="246" width="346" height="8" rx="4" fill="url(#mercorBar)">
+      <animate attributeName="width" values="130;346;318;346" dur="4.5s" repeatCount="indefinite"/>
     </rect>
-    <text x="20" y="224" font-family="Consolas, monospace" font-size="10.5" fill="#818cf8">STATUS: ACTIVE FRONTIER EVAL ARCHITECT</text>
+    <text x="18" y="271" font-family="Consolas, monospace" font-size="10" fill="#818cf8">CORE: TERMINAL BENCH 4/4.1/5 · DATA ENG AI EVALS</text>
   </g>
 
-  <!-- Card 2: TURING -->
+  <!-- CARD 2: TURING -->
   <g transform="translate(409, 8)">
-    <rect width="382" height="239" rx="16" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.8"/>
+    <rect width="382" height="284" rx="16" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="1.6" stroke-opacity="0.85"/>
     <rect x="0" y="0" width="382" height="6" rx="3" fill="url(#turingBar)"/>
-    <circle cx="28" cy="36" r="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
-    <text x="28" y="40" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#e0f2fe">T</text>
-    <text x="48" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800" fill="#e0f2fe">TURING</text>
-    <text x="48" y="51" font-family="Consolas, monospace" font-size="11" fill="#7dd3fc">AI Research &amp; Evaluation Engineer</text>
-    <rect x="242" y="24" width="124" height="22" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.6"/>
-    <text x="304" y="39" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#bae6fd">45+ STEM ENVS</text>
+    <!-- Animated Turing Geometric T Neural Crest -->
+    <g transform="translate(18, 20)">
+      <rect width="38" height="38" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+      <path d="M9 12 L29 12 M19 12 L19 29" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="9" cy="12" r="2.5" fill="#00f2fe">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="29" cy="12" r="2.5" fill="#00f2fe">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="19" cy="29" r="2.5" fill="#38bdf8">
+        <animate attributeName="r" values="2;3.6;2" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="66" y="36" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#e0f2fe">TURING</text>
+    <text x="66" y="54" font-family="Consolas, monospace" font-size="10.5" fill="#7dd3fc">AI Research &amp; Eval Eng · Jul 2026–Present</text>
+    <rect x="260" y="22" width="106" height="22" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.7"/>
+    <text x="313" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#bae6fd">45+ STEM ENVS</text>
 
-    <text x="20" y="84" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Built 45+ Terminal Bench 3, 4 &amp; 4.1 STEM envs</text>
-    <text x="20" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 100% frontier LLM stumping on coupled physics</text>
-    <text x="20" y="128" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 5.0/5.0 rubric quality &amp; pass@k calibration</text>
-    <text x="20" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Trajectory failure taxonomy &amp; RLVR post-train</text>
+    <line x1="18" y1="70" x2="364" y2="70" stroke="#38bdf8" stroke-opacity="0.28"/>
 
-    <text x="20" y="186" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">MODEL-BREAKING STUMP RATE</text>
-    <text x="362" y="186" text-anchor="end" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">5.0/5.0 QC · 0% LEAK</text>
-    <rect x="20" y="196" width="342" height="8" rx="4" fill="#1e293b"/>
-    <rect x="20" y="196" width="342" height="8" rx="4" fill="url(#turingBar)">
-      <animate attributeName="width" values="140;342;310;342" dur="4.8s" repeatCount="indefinite"/>
+    <text x="18" y="94" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Built 45+ TerminalBench 3, 4 &amp; 4.1 STEM/DE envs</text>
+    <text x="18" y="116" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 100% baseline frontier stumping for targeted SFT</text>
+    <text x="18" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 5-axis rubrics &amp; programmatic graders (50+ tasks)</text>
+    <text x="18" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• 50+ hermetic Docker/Harbor sandboxes (0% leak)</text>
+    <text x="18" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Triaged 100+ model bugs → SFT (-35% drift, +25% cal)</text>
+
+    <g transform="translate(18, 198)">
+      <rect x="0" y="0" width="108" height="32" rx="8" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="54" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#38bdf8">100%</text>
+      <text x="54" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">MODEL STUMPING</text>
+
+      <rect x="118" y="0" width="108" height="32" rx="8" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="172" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#34d399">50+ Envs</text>
+      <text x="172" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">DOCKER / HARBOR</text>
+
+      <rect x="236" y="0" width="110" height="32" rx="8" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="291" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#fbbf24">100+ SFT</text>
+      <text x="291" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">TRIAGED EXEMPLARS</text>
+    </g>
+
+    <rect x="18" y="246" width="346" height="8" rx="4" fill="#1e293b"/>
+    <rect x="18" y="246" width="346" height="8" rx="4" fill="url(#turingBar)">
+      <animate attributeName="width" values="145;346;312;346" dur="4.8s" repeatCount="indefinite"/>
     </rect>
-    <text x="20" y="224" font-family="Consolas, monospace" font-size="10.5" fill="#38bdf8">DOMAIN: PHYSICS · MECH ENG · SCIENTIFIC CLI</text>
+    <text x="18" y="271" font-family="Consolas, monospace" font-size="10" fill="#38bdf8">CORE: STEM · MECH/AERO · PHYSICS · AI POST-TRAINING</text>
   </g>
 
-  <!-- Card 3: EX-GOOGLE -->
+  <!-- CARD 3: GOOGLE (EX-GOOGLE) -->
   <g transform="translate(810, 8)">
-    <rect width="382" height="239" rx="16" fill="url(#cardBg)" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.8"/>
+    <rect width="382" height="284" rx="16" fill="url(#cardBg)" stroke="#34d399" stroke-width="1.6" stroke-opacity="0.85"/>
     <rect x="0" y="0" width="382" height="6" rx="3" fill="url(#googleBar)"/>
-    <circle cx="28" cy="36" r="11" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
-    <text x="28" y="40" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#ecfdf5">G</text>
-    <text x="48" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800" fill="#ecfdf5">EX-GOOGLE</text>
-    <text x="48" y="51" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">Sr. SWE · Data Warehousing &amp; Analytics</text>
-    <rect x="262" y="24" width="104" height="22" rx="11" fill="#064e3b" stroke="#34d399" stroke-opacity="0.6"/>
-    <text x="314" y="39" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#a7f3d0">BIGQUERY · PLX</text>
+    <!-- Authentic 4-Color Google G Emblem -->
+    <g transform="translate(18, 20)">
+      <rect width="38" height="38" rx="10" fill="#ffffff"/>
+      <path d="M29.4 19.3c0-.8-.1-1.5-.2-2.2H19v4.2h5.8c-.3 1.3-1 2.5-2.1 3.3v2.7h3.5c2-1.9 3.2-4.7 3.2-8z" fill="#4285F4"/>
+      <path d="M19 29.8c2.9 0 5.4-1 7.2-2.6l-3.5-2.7c-1 .7-2.2 1.1-3.7 1.1-2.8 0-5.2-1.9-6.1-4.5H9.3v2.8c1.8 3.5 5.4 5.9 9.7 5.9z" fill="#34A853"/>
+      <path d="M12.9 21.1c-.2-.7-.3-1.4-.3-2.1s.1-1.4.3-2.1v-2.8H9.3C8.5 15.6 8.1 17.3 8.1 19s.4 3.4 1.2 4.9l3.6-2.8z" fill="#FBBC05"/>
+      <path d="M19 12.4c1.6 0 3 .6 4.1 1.6l3.1-3.1C24.4 9.2 21.9 8.2 19 8.2c-4.3 0-7.9 2.4-9.7 5.9l3.6 2.8c.9-2.6 3.3-4.5 6.1-4.5z" fill="#EA4335"/>
+    </g>
+    <text x="66" y="36" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">
+      <tspan fill="#4285f4">G</tspan><tspan fill="#ea4335">o</tspan><tspan fill="#fbbc05">o</tspan><tspan fill="#4285f4">g</tspan><tspan fill="#34a853">l</tspan><tspan fill="#ea4335">e</tspan><tspan fill="#94a3b8" font-size="12"> (Ex)</tspan>
+    </text>
+    <text x="66" y="54" font-family="Consolas, monospace" font-size="10.5" fill="#6ee7b7">Sr. SWE Data Warehousing · 2023–2025</text>
+    <rect x="266" y="22" width="100" height="22" rx="11" fill="#064e3b" stroke="#34d399" stroke-opacity="0.7"/>
+    <text x="316" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#a7f3d0">BIGQUERY · PLX</text>
 
-    <text x="20" y="84" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Google Cloud BigQuery &amp; Dremel warehousing</text>
-    <text x="20" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Piper / Critique code reviews &amp; CI automation</text>
-    <text x="20" y="128" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Workflows, Looker &amp; PLX executive telemetry</text>
-    <text x="20" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• High-scale ETL, FinOps &amp; schema governance</text>
+    <line x1="18" y1="70" x2="364" y2="70" stroke="#34d399" stroke-opacity="0.28"/>
 
-    <text x="20" y="186" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">DATA INFRASTRUCTURE SCALE</text>
-    <text x="362" y="186" text-anchor="end" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#34d399">PB-SCALE · GCP</text>
-    <rect x="20" y="196" width="342" height="8" rx="4" fill="#1e293b"/>
-    <rect x="20" y="196" width="342" height="8" rx="4" fill="url(#googleBar)">
-      <animate attributeName="width" values="160;342;305;342" dur="5.1s" repeatCount="indefinite"/>
+    <text x="18" y="94" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• BigQuery, SQL &amp; Workflows/Piper ELT (+30% reliab.)</text>
+    <text x="18" y="116" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Dimensional CSCD data marts → -35% PLX/Looker lag</text>
+    <text x="18" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Deprecated 3K+ assets/qtr · -20% BigQuery latency</text>
+    <text x="18" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Data Nexus &amp; Piper idempotent backfills (+15% eff.)</text>
+    <text x="18" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">• Cleansed 90K+ Cloud sales records (+30% quality)</text>
+
+    <g transform="translate(18, 198)">
+      <rect x="0" y="0" width="108" height="32" rx="8" fill="#052e16" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="54" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#34d399">-35% Lag</text>
+      <text x="54" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">BIGQUERY / PLX</text>
+
+      <rect x="118" y="0" width="108" height="32" rx="8" fill="#052e16" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="172" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#60a5fa">90K+ Recs</text>
+      <text x="172" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">CLOUD DATA OPS</text>
+
+      <rect x="236" y="0" width="110" height="32" rx="8" fill="#052e16" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="291" y="14" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#fbbf24">3K+/Qtr</text>
+      <text x="291" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">DW GOVERNANCE</text>
+    </g>
+
+    <rect x="18" y="246" width="346" height="8" rx="4" fill="#1e293b"/>
+    <rect x="18" y="246" width="346" height="8" rx="4" fill="url(#googleBar)">
+      <animate attributeName="width" values="160;346;308;346" dur="5.1s" repeatCount="indefinite"/>
     </rect>
-    <text x="20" y="224" font-family="Consolas, monospace" font-size="10.5" fill="#34d399">STACK: BIGQUERY · SQL · PIPER · LOOKER</text>
+    <text x="18" y="271" font-family="Consolas, monospace" font-size="10" fill="#34d399">MOTIVITY LABS &amp; ARTECH · GCP · BIGQUERY · PIPER</text>
   </g>
 </svg>

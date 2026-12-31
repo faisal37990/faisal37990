@@ -1,20 +1,21 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Faisal Sharif — AI Evaluation, Terminal Benchmarking, Mercor, Turing, Ex-Google" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Faisal Sharif — Terminal Bench 3, 4, 4.1, 5, AI Evaluation, AI Training, Mercor, Turing, Ex-Google, Mechanical Engineering Research" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/typing-headline.svg" alt="Animated Typing Headline: Terminal Bench 3, 4, 4.1, 5, Mercor, Turing, Ex-Google, STEM Research" width="100%" />
+  <img src="./assets/typing-headline.svg" alt="Animated Typing Headline: Terminal Bench 3, 4, 4.1, 5, AI Evaluation &amp; Training, Mercor, Turing, Ex-Google, Mechanical STEM Research" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Mercor-Terminal_Bench_4%2C_4.1_%26_5-6366F1?style=for-the-badge&logo=probot&logoColor=white" alt="Mercor" />
-  <img src="https://img.shields.io/badge/Turing-45%2B_STEM_%26_TB_3%2F4%2F4.1_Envs-0284C7?style=for-the-badge&logo=openai&logoColor=white" alt="Turing" />
-  <img src="https://img.shields.io/badge/Ex--Google-BigQuery_%26_Data_Warehousing-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Ex-Google" />
-  <img src="https://img.shields.io/badge/Mechanical_%26_Physics-STEM_Research-F59E0B?style=for-the-badge&logo=wolfram&logoColor=060b19" alt="Mechanical and Physics Research" />
+  <img src="https://img.shields.io/badge/Mercor-Terminal_Bench_4%2C_4.1_%26_5-6366F1?style=for-the-badge&logo=probot&logoColor=white" alt="Mercor — Terminal Bench 4, 4.1 & 5" />
+  <img src="https://img.shields.io/badge/Turing-45%2B_STEM_%26_TB_3%2F4%2F4.1_Envs-0284C7?style=for-the-badge&logo=openai&logoColor=white" alt="Turing — 45+ STEM & TB 3/4/4.1 Environments" />
+  <img src="https://img.shields.io/badge/Ex--Google-BigQuery_%26_Data_Warehousing-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Ex-Google — BigQuery & Data Warehousing" />
+  <img src="https://img.shields.io/badge/Mechanical_R%26D-VTU_B.E._%C2%B7_FMEA_%C2%B7_Physics-F59E0B?style=for-the-badge&logo=wolfram&logoColor=060b19" alt="Mechanical Engineering Research & R&D" />
+  <img src="https://img.shields.io/badge/Tbench--AI-63_PRs_%C2%B7_38_Merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Tbench-AI 63 PRs, 38 Merged" />
 </div>
 
 <div align="center">
@@ -38,7 +39,7 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
-### Core AI Evaluation, Training & Cloud Engineering Impact
+### Core AI Evaluation, AI Training & Cloud Data Engineering (`Mercor` · `Turing` · `Ex-Google`)
 
 <div align="center">
   <img src="./assets/brand-showcase.svg" alt="Mercor, Turing, and Ex-Google Engineering Impact" width="100%" />
@@ -47,17 +48,25 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/research-impact.svg" alt="Mechanical Engineering, Aerospace, Physics Research and AI Training" width="100%" />
+  <img src="./assets/ai-eval-training-pipeline.svg" alt="Animated Terminal Bench, AI Evaluation, and Frontier LLM Post-Training Architecture Pipeline" width="100%" />
+</div>
+
+<br/>
+
+### Mechanical Engineering Research & Upstream Open-Source Impact
+
+<div align="center">
+  <img src="./assets/research-impact.svg" alt="Mechanical Engineering Research, Robotics R&amp;D, and 63+ Tbench-AI Open-Source Contributions" width="100%" />
 </div>
 
 <br/>
 
 ```mermaid
 flowchart LR
-    R["Mechanical & R&D Eng<br/>VTU B.E. · Mukunda Foods<br/>Prototyping · FMEA · Analytics"] --> G["Google (Motivity / Artech)<br/>Sr. SWE Data Warehousing<br/>BigQuery · Piper · Looker · PLX"]
+    R["Mechanical & R&D Eng<br/>VTU B.E. · Mukunda Foods<br/>DoughBot/PizzaBot · FMEA · PnL"] --> G["Google (Motivity / Artech)<br/>Sr. SWE Data Warehousing<br/>BigQuery · Piper · Looker · PLX"]
     G --> T["Turing<br/>AI Research & Eval Engineer<br/>45+ TerminalBench 3/4/4.1 STEM Envs"]
     T --> M["Mercor<br/>AI Evaluation Engineer<br/>Terminal Bench 4, 4.1 & 5 · 15+ Turn"]
-    M --> O["Open-Source Ecosystem<br/>Tbench-AI · Apache Iceberg<br/>fsspec · Dask · PyData"]
+    M --> O["Open-Source Ecosystem<br/>Tbench-AI (63 PRs · 38 Merged)<br/>Iceberg · fsspec · Dask · PyData"]
     style R fill:#1c1917,stroke:#f59e0b,color:#fef3c7
     style G fill:#052e16,stroke:#34d399,color:#ecfdf5
     style T fill:#082f49,stroke:#38bdf8,color:#e0f2fe
@@ -73,15 +82,15 @@ flowchart LR
 
 <div align="center">
   <img src="https://img.shields.io/badge/Terminal_Bench_3%2F4%2F4.1%2F5-0F172A?style=for-the-badge&logo=gnubash&logoColor=00f2fe" alt="Terminal Bench" />
-  <img src="https://img.shields.io/badge/LLM_Post--Training_%26_SFT-4C1D95?style=for-the-badge&logo=huggingface&logoColor=white" alt="LLM Post-Training and SFT" />
-  <img src="https://img.shields.io/badge/Docker_%26_Harbor_Sandboxes-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker and Harbor" />
+  <img src="https://img.shields.io/badge/Frontier_LLM_Post--Training_%26_SFT-4C1D95?style=for-the-badge&logo=huggingface&logoColor=white" alt="LLM Post-Training and SFT" />
+  <img src="https://img.shields.io/badge/5--Axis_Rubrics_%26_JSON%2FPython_Verifiers-1E1B4B?style=for-the-badge&logo=pytest&logoColor=a5b4fc" alt="5-Axis Rubrics & Programmatic Verifiers" />
+  <img src="https://img.shields.io/badge/Docker_%26_CNCF_Harbor-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker and Harbor" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Google_Cloud_%26_BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="GCP BigQuery" />
-  <img src="https://img.shields.io/badge/SQL_%2F_Dremel-025E8C?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL and Dremel" />
+  <img src="https://img.shields.io/badge/SQL_%2F_Dremel_%2F_Piper-025E8C?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL, Dremel & Piper" />
   <img src="https://img.shields.io/badge/Apache_Iceberg-0F172A?style=for-the-badge&logo=apache&logoColor=00f2fe" alt="Apache Iceberg" />
-  <img src="https://img.shields.io/badge/Looker_%26_Power_BI-F59E0B?style=for-the-badge&logo=looker&logoColor=060b19" alt="Looker and Power BI" />
+  <img src="https://img.shields.io/badge/Looker_%26_Power_BI_%26_PLX-F59E0B?style=for-the-badge&logo=looker&logoColor=060b19" alt="Looker, Power BI & PLX" />
   <img src="https://img.shields.io/badge/Dask_%26_PyData-FDA061?style=for-the-badge&logo=dask&logoColor=060b19" alt="Dask and PyData" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Z3_Formal_Verification-1E293B?style=for-the-badge&logo=microsoft&logoColor=38bdf8" alt="Z3" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </div>
@@ -104,10 +113,10 @@ flowchart LR
 
 ### Upstream Open-Source Contributions
 
-#### AI Evaluation, Benchmarks, MCP Security & GPU Compilers (`Tbench-AI` — 43 PRs, 20+ Merged)
-- **[`Tbench-AI/redbox`](https://github.com/Tbench-AI/redbox/pulls?q=author%3Afaisal37990)** (**20 PRs**, [`#20`](https://github.com/Tbench-AI/redbox/pull/20)–[`#39`](https://github.com/Tbench-AI/redbox/pull/39), 12+ merged) — MCP firewall detectors (`RB011`–`RB017`), `pin --diff`, `redbox.policy.toml`, `.pre-commit-hooks.yaml`, SIEM/OTel & fail-closed lockfile hot-reload, cross-platform `scan --auto` / `init`, Streamable HTTP/SSE proxy, `doctor`, SHA-256/HMAC lockfile sealing, GitHub Marketplace `action.yml` & Homebrew formula, and Benchmark Vectors `V09`–`V15`.
-- **[`Tbench-AI/zero`](https://github.com/Tbench-AI/zero/pulls?q=author%3Afaisal37990)** (**17 PRs**, [`#25`](https://github.com/Tbench-AI/zero/pull/25)–[`#41`](https://github.com/Tbench-AI/zero/pull/41), 6+ merged) — JAX FFI & CMake bindings, `zero lsp` Z3 hover & quick-fixes, Z3-verified LLM kernels (`cross_entropy`, `layernorm`, `geglu`, `moe_topk_router`, `paged_kv_append` `f32`/`bf16`, `flash_attn_gqa`, `qk_norm`, `rope_bf16`, `gelu_tanh`), CUDA/HIP Graph capture-safe stream launchers, `block_sum`/`block_max` reduction autodiff, 3D/4D stride overflow proofs (`flash_attn_batched.zero`), `zero perf-gate`, `zero report`, NCCL/RCCL `dlopen` collective transport, Vulkan 1.2 SPIR-V harness, and H100/B200/MI300X roofline benchmark harness.
-- **[`Tbench-AI/relaybench`](https://github.com/Tbench-AI/relaybench/pulls?q=author%3Afaisal37990)** (**6 PRs**, [`#34`](https://github.com/Tbench-AI/relaybench/pull/34)–[`#39`](https://github.com/Tbench-AI/relaybench/pull/39), 2+ merged) — `--topology multi_repo` microservice handoff & `microservice-schema-relay` suite, `analyze-handoff` token/diff metrics, `contract graph` Mermaid/DOT/JSON exporter with cycle detection, `pareto` cost-vs-retention frontier analyzer, `suite-stats` telemetry, and `audit-dir` batch clean-room transcript auditor.
+#### AI Evaluation, Benchmarks, MCP Security & GPU Compilers (`Tbench-AI` — **63 PRs, 38 Merged**)
+- **[`Tbench-AI/redbox`](https://github.com/Tbench-AI/redbox/pulls?q=author%3Afaisal37990)** (**26 PRs**, [`#20`](https://github.com/Tbench-AI/redbox/pull/20)–[`#46`](https://github.com/Tbench-AI/redbox/pull/46), **21 merged**) — MCP firewall detectors (`RB011`–`RB018` incl. `prompt_templates`), `lint-policy`, CycloneDX 1.5 `sbom`, `pin --diff`, `redbox.policy.toml`, `.pre-commit-hooks.yaml`, SIEM/OTel & fail-closed lockfile hot-reload, cross-platform `scan --auto` / `init`, Streamable HTTP/SSE proxy, `doctor`, SHA-256/HMAC lockfile sealing, GitHub Marketplace `action.yml` & Homebrew formula, and Benchmark Vectors `V09`–`V18`.
+- **[`Tbench-AI/zero`](https://github.com/Tbench-AI/zero/pulls?q=author%3Afaisal37990)** (**25 PRs**, [`#25`](https://github.com/Tbench-AI/zero/pull/25)–[`#50`](https://github.com/Tbench-AI/zero/pull/50), **15 merged**) — JAX FFI & CMake bindings, `zero lsp` Z3 hover & quick-fixes, Z3-verified LLM kernels (`rms_norm`, `rms_norm_bf16`, `silu`, `relu2_glu`, `l2_norm`, `gelu_tanh`, `kl_div`, `cross_entropy`, `layernorm`, `geglu`, `moe_topk_router`, `paged_kv_append` `f32`/`bf16`, `flash_attn_gqa`, `qk_norm`, `rope_bf16`), `smem_planner.py`, CUDA/HIP Graph capture-safe stream launchers, `block_sum`/`block_max` reduction autodiff, 3D/4D stride overflow proofs, `zero perf-gate`, `zero report`, NCCL/RCCL `dlopen` collective transport, Vulkan 1.2 SPIR-V harness, and H100/B200/MI300X roofline benchmark harness.
+- **[`Tbench-AI/relaybench`](https://github.com/Tbench-AI/relaybench/pulls?q=author%3Afaisal37990)** (**12 PRs**, [`#34`](https://github.com/Tbench-AI/relaybench/pull/34)–[`#46`](https://github.com/Tbench-AI/relaybench/pull/46), **2 merged**) — `compact-handoff`, `simulate-chain`, `leaderboard`, `compare-stages`, `lint-suite`, `check-crucible`, `--topology multi_repo` microservice handoff & `microservice-schema-relay` suite, `analyze-handoff` token/diff metrics, `contract graph` Mermaid/DOT/JSON exporter with cycle detection, `pareto` cost-vs-retention frontier analyzer, `suite-stats` telemetry, and `audit-dir` batch clean-room transcript auditor.
 
 #### Lakehouse & Cloud Storage
 - [`apache/iceberg-python#4630`](https://github.com/apache/iceberg-python/pull/4630) & [`#4631`](https://github.com/apache/iceberg-python/pull/4631) — Safe `purge_table()` cleanup and eliminating deleted-only parent manifest-list bloat.

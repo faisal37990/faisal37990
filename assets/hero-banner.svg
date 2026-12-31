@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Faisal Sharif - AI Evaluation, Terminal Bench 3, 4, 4.1 and 5, Mercor, Turing, Ex-Google">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Faisal Sharif - Terminal Bench 3, 4, 4.1, 5, AI Evaluation, AI Training, Mercor, Turing, Ex-Google, Mechanical Engineering Research">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#040814"/>
-      <stop offset="45%" stop-color="#0b1530"/>
-      <stop offset="100%" stop-color="#130d2e"/>
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="48%" stop-color="#0a1633"/>
+      <stop offset="100%" stop-color="#140c2e"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8">
@@ -18,14 +18,20 @@
     </linearGradient>
     <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00f2fe" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00f2fe"/>
-      <stop offset="35%" stop-color="#6366f1"/>
-      <stop offset="70%" stop-color="#a855f7"/>
+      <stop offset="30%" stop-color="#6366f1"/>
+      <stop offset="65%" stop-color="#a855f7"/>
       <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="googleRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4285f4"/>
+      <stop offset="33%" stop-color="#ea4335"/>
+      <stop offset="66%" stop-color="#fbbc05"/>
+      <stop offset="100%" stop-color="#34a853"/>
     </linearGradient>
     <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.34"/>
@@ -39,130 +45,171 @@
       <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#38bdf8" stroke-opacity="0.075" stroke-width="1"/>
     </pattern>
     <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="306" rx="20"/>
+      <rect x="2" y="2" width="1196" height="326" rx="20"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="1200" height="310" fill="url(#bgGrad)"/>
-    <rect width="1200" height="310" fill="url(#grid)"/>
+    <rect width="1200" height="330" fill="url(#bgGrad)"/>
+    <rect width="1200" height="330" fill="url(#grid)"/>
 
     <!-- Ambient drifting neon orbs -->
-    <circle cx="180" cy="70" r="190" fill="url(#orbCyan)">
-      <animate attributeName="cx" values="160;240;160" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="60;110;60" dur="8s" repeatCount="indefinite"/>
+    <circle cx="180" cy="70" r="195" fill="url(#orbCyan)">
+      <animate attributeName="cx" values="150;250;150" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="55;115;55" dur="8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1020" cy="230" r="220" fill="url(#orbPurple)">
-      <animate attributeName="cx" values="1040;940;1040" dur="12s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="240;180;240" dur="9s" repeatCount="indefinite"/>
+    <circle cx="1020" cy="240" r="230" fill="url(#orbPurple)">
+      <animate attributeName="cx" values="1050;935;1050" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="250;175;250" dur="9s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="640" cy="270" r="170" fill="url(#orbAmber)">
-      <animate attributeName="cx" values="580;690;580" dur="11s" repeatCount="indefinite"/>
+    <circle cx="630" cy="285" r="175" fill="url(#orbAmber)">
+      <animate attributeName="cx" values="565;705;565" dur="11s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Animated orbital radar emblem on right -->
-    <g transform="translate(1035, 145)" opacity="0.85">
-      <circle r="76" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6">
+    <!-- Right-side animated Terminal Bench / AI Evaluation Orbital Engine -->
+    <g transform="translate(1042, 138)">
+      <circle r="86" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="7 6">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
       </circle>
-      <circle r="54" fill="none" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1.8" stroke-dasharray="18 10">
+      <circle r="64" fill="none" stroke="#a855f7" stroke-opacity="0.4" stroke-width="1.8" stroke-dasharray="20 10">
         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
       </circle>
-      <circle r="32" fill="none" stroke="#00f2fe" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4">
+      <circle r="42" fill="none" stroke="#00f2fe" stroke-opacity="0.58" stroke-width="1.5" stroke-dasharray="5 5">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
       </circle>
-      <circle r="10" fill="#00f2fe" opacity="0.85">
-        <animate attributeName="r" values="8;13;8" dur="2.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.9;0.45;0.9" dur="2.6s" repeatCount="indefinite"/>
+      <circle r="22" fill="#0c1b3a" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="800" fill="#00f2fe">TB5</text>
+      <circle r="22" fill="none" stroke="#00f2fe" stroke-width="1.5" opacity="0.7">
+        <animate attributeName="r" values="22;36;22" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0.05;0.75" dur="2.6s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="76" cy="0" r="4" fill="#38bdf8">
+      <circle cx="86" cy="0" r="4.5" fill="#38bdf8">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="0" cy="-54" r="3.5" fill="#f59e0b">
+      <circle cx="0" cy="-64" r="4" fill="#f59e0b">
         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6s" repeatCount="indefinite"/>
       </circle>
-      <text x="0" y="102" text-anchor="middle" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" fill="#7dd3fc" letter-spacing="2">HARBOR · Z3 · RLVR</text>
+      <circle cx="-42" cy="0" r="3.5" fill="#34d399">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="110" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#7dd3fc" letter-spacing="1.6">EVAL · SFT · HARBOR</text>
+      <text x="0" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">63 TBENCH-AI PRs · 38 MERGED</text>
     </g>
 
     <!-- Floating animated data particles -->
-    <circle cx="110" cy="245" r="2.5" fill="#00f2fe">
-      <animate attributeName="cy" values="260;40;260" dur="9s" repeatCount="indefinite"/>
+    <circle cx="110" cy="260" r="2.5" fill="#00f2fe">
+      <animate attributeName="cy" values="285;38;285" dur="9s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.15;0.9;0.15" dur="9s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="430" cy="50" r="2" fill="#a855f7">
-      <animate attributeName="cy" values="40;275;40" dur="11s" repeatCount="indefinite"/>
+    <circle cx="430" cy="48" r="2" fill="#a855f7">
+      <animate attributeName="cy" values="36;295;36" dur="11s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;0.85;0.2" dur="11s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="820" cy="230" r="2.5" fill="#34d399">
-      <animate attributeName="cy" values="265;55;265" dur="8.5s" repeatCount="indefinite"/>
+    <circle cx="820" cy="250" r="2.5" fill="#34d399">
+      <animate attributeName="cy" values="290;50;290" dur="8.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;0.9;0.2" dur="8.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="910" cy="70" r="2" fill="#f59e0b">
-      <animate attributeName="cy" values="55;265;55" dur="10.5s" repeatCount="indefinite"/>
+    <circle cx="910" cy="68" r="2" fill="#f59e0b">
+      <animate attributeName="cy" values="48;285;48" dur="10.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;0.85;0.2" dur="10.5s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Sweeping neon scanline -->
-    <rect x="-260" y="0" width="260" height="4" fill="url(#scanGrad)">
-      <animate attributeName="x" values="-260;1200" dur="4.2s" repeatCount="indefinite"/>
+    <!-- Sweeping neon scanlines -->
+    <rect x="-280" y="0" width="280" height="4" fill="url(#scanGrad)">
+      <animate attributeName="x" values="-280;1200" dur="4.2s" repeatCount="indefinite"/>
     </rect>
-    <rect x="1200" y="304" width="260" height="4" fill="url(#scanGrad)">
-      <animate attributeName="x" values="1200;-260" dur="4.8s" repeatCount="indefinite"/>
+    <rect x="1200" y="324" width="280" height="4" fill="url(#scanGrad)">
+      <animate attributeName="x" values="1200;-280" dur="4.8s" repeatCount="indefinite"/>
     </rect>
 
     <!-- Live terminal status pill -->
-    <g transform="translate(56, 36)">
-      <rect width="378" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(52, 30)">
+      <rect width="510" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
       <circle cx="18" cy="14" r="4.5" fill="#22c55e">
-        <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
       </circle>
-      <text x="32" y="18" font-family="Consolas, 'Fira Code', monospace" font-size="12" font-weight="600" fill="#bae6fd">SYSTEM ONLINE · TERMINAL BENCH 3 / 4 / 4.1 / 5</text>
+      <text x="32" y="18" font-family="Consolas, 'Fira Code', monospace" font-size="11.5" font-weight="700" fill="#bae6fd">TERMINAL BENCH 3 / 4 / 4.1 / 5 · AI EVALUATION &amp; LLM POST-TRAINING</text>
     </g>
 
     <!-- Hero Title -->
-    <text x="56" y="124" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="54" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1">FAISAL SHARIF</text>
-    <text x="56" y="162" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="600" fill="#e2e8f0">AI Evaluation &amp; Post-Training Architect · Terminal Bench 3 / 4 / 4.1 / 5 · Mechanical STEM Research</text>
-    <text x="56" y="190" font-family="Consolas, 'Fira Code', monospace" font-size="13.5" fill="#94a3b8">Frontier Model-Breaking Verifiers · Sandboxed Docker/Harbor RL Envs · BigQuery / Cloud Warehousing · Z3 &amp; GPU Kernels</text>
+    <text x="52" y="116" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="54" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1">FAISAL SHARIF</text>
+    <text x="52" y="152" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#f1f5f9">AI Evaluation &amp; Training Engineer · Ex-Google Data Warehousing · Mechanical STEM Researcher</text>
+    <text x="52" y="180" font-family="Consolas, 'Fira Code', monospace" font-size="13" fill="#94a3b8">100% Frontier Model Stumping · 5-Axis Programmatic Verifiers · Hermetic Docker/Harbor RL Envs · 63+ Tbench-AI PRs</text>
 
-    <!-- Brand highlight pills row -->
-    <g transform="translate(56, 218)">
-      <!-- Mercor -->
-      <rect x="0" y="0" width="212" height="46" rx="10" fill="#1e1b4b" fill-opacity="0.88" stroke="#818cf8" stroke-width="1.3"/>
-      <circle cx="18" cy="23" r="5" fill="#818cf8">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    <!-- Brand Identity Pills Row (MERCOR | TURING | GOOGLE | MECH R&D) -->
+    <g transform="translate(52, 208)">
+      <!-- MERCOR Brand Pill -->
+      <rect x="0" y="0" width="212" height="62" rx="12" fill="#181542" stroke="#818cf8" stroke-width="1.5"/>
+      <rect x="0" y="0" width="212" height="4" rx="2" fill="#818cf8"/>
+      <g transform="translate(14, 15)">
+        <rect width="32" height="32" rx="8" fill="#312e81" stroke="#a5b4fc" stroke-width="1.2"/>
+        <path d="M8 24 L8 9 L16 18 L24 9 L24 24" fill="none" stroke="#e0e7ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <circle cx="196" cy="18" r="3.5" fill="#818cf8">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2.0s" repeatCount="indefinite"/>
       </circle>
-      <text x="32" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#e0e7ff">MERCOR</text>
-      <text x="32" y="36" font-family="Consolas, monospace" font-size="10.5" fill="#a5b4fc">TB 4 / 4.1 / 5 · 15+ Turn</text>
+      <text x="56" y="29" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#e0e7ff" letter-spacing="0.5">MERCOR</text>
+      <text x="56" y="47" font-family="Consolas, monospace" font-size="10.5" fill="#a5b4fc">TB 4 / 4.1 / 5 · 15+ Turn</text>
 
-      <!-- Turing -->
-      <rect x="226" y="0" width="218" height="46" rx="10" fill="#082f49" fill-opacity="0.88" stroke="#38bdf8" stroke-width="1.3"/>
-      <circle cx="244" cy="23" r="5" fill="#38bdf8">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      <!-- TURING Brand Pill -->
+      <rect x="226" y="0" width="214" height="62" rx="12" fill="#072840" stroke="#38bdf8" stroke-width="1.5"/>
+      <rect x="226" y="0" width="214" height="4" rx="2" fill="#38bdf8"/>
+      <g transform="translate(240, 15)">
+        <rect width="32" height="32" rx="8" fill="#0c4a6e" stroke="#7dd3fc" stroke-width="1.2"/>
+        <path d="M8 10 L24 10 M16 10 L16 24" fill="none" stroke="#e0f2fe" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="8" cy="10" r="2" fill="#00f2fe"/>
+        <circle cx="24" cy="10" r="2" fill="#00f2fe"/>
+        <circle cx="16" cy="24" r="2" fill="#00f2fe"/>
+      </g>
+      <circle cx="424" cy="18" r="3.5" fill="#38bdf8">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2.3s" repeatCount="indefinite"/>
       </circle>
-      <text x="258" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#e0f2fe">TURING</text>
-      <text x="258" y="36" font-family="Consolas, monospace" font-size="10.5" fill="#7dd3fc">45+ STEM &amp; TB 3/4/4.1</text>
+      <text x="282" y="29" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#e0f2fe" letter-spacing="0.5">TURING</text>
+      <text x="282" y="47" font-family="Consolas, monospace" font-size="10.5" fill="#7dd3fc">45+ STEM &amp; TB 3/4/4.1</text>
 
-      <!-- Ex-Google -->
-      <rect x="458" y="0" width="212" height="46" rx="10" fill="#052e16" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3"/>
-      <circle cx="476" cy="23" r="5" fill="#34d399">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.7s" repeatCount="indefinite"/>
+      <!-- GOOGLE Brand Pill (Authentic 4-Color Google G Emblem) -->
+      <rect x="454" y="0" width="214" height="62" rx="12" fill="#091f21" stroke="#34d399" stroke-width="1.5"/>
+      <rect x="454" y="0" width="214" height="4" rx="2" fill="url(#googleRibbon)"/>
+      <g transform="translate(468, 15)">
+        <rect width="32" height="32" rx="8" fill="#ffffff"/>
+        <!-- 4-color Google G vector mark -->
+        <path d="M24.8 16.3c0-.7-.1-1.3-.2-1.9H16v3.6h4.9c-.2 1.1-.9 2.1-1.8 2.8v2.3h3c1.7-1.6 2.7-4 2.7-6.8z" fill="#4285F4"/>
+        <path d="M16 25.2c2.5 0 4.6-.8 6.1-2.2l-3-2.3c-.8.6-1.9.9-3.1.9-2.4 0-4.4-1.6-5.1-3.8H7.8v2.4c1.5 3 4.6 5 8.2 5z" fill="#34A853"/>
+        <path d="M10.9 17.8c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8v-2.4H7.8C7.2 13.1 6.8 14.5 6.8 16s.4 2.9 1 4.2l3.1-2.4z" fill="#FBBC05"/>
+        <path d="M16 10.4c1.3 0 2.6.5 3.5 1.4l2.6-2.6C20.5 7.7 18.5 6.8 16 6.8c-3.6 0-6.7 2-8.2 5l3.1 2.4c.7-2.2 2.7-3.8 5.1-3.8z" fill="#EA4335"/>
+      </g>
+      <circle cx="652" cy="18" r="3.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/>
       </circle>
-      <text x="490" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ecfdf5">EX-GOOGLE</text>
-      <text x="490" y="36" font-family="Consolas, monospace" font-size="10.5" fill="#6ee7b7">BigQuery · Piper · PLX</text>
+      <text x="510" y="29" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" letter-spacing="0.3">
+        <tspan fill="#4285f4">G</tspan><tspan fill="#ea4335">o</tspan><tspan fill="#fbbc05">o</tspan><tspan fill="#4285f4">g</tspan><tspan fill="#34a853">l</tspan><tspan fill="#ea4335">e</tspan><tspan fill="#94a3b8" font-size="11"> (Ex)</tspan>
+      </text>
+      <text x="510" y="47" font-family="Consolas, monospace" font-size="10.5" fill="#6ee7b7">BigQuery · Piper · PLX</text>
 
-      <!-- Mechanical / Physics STEM Research -->
-      <rect x="684" y="0" width="236" height="46" rx="10" fill="#291d0a" fill-opacity="0.9" stroke="#f59e0b" stroke-width="1.3"/>
-      <circle cx="702" cy="23" r="5" fill="#f59e0b">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/>
+      <!-- MECHANICAL & STEM R&D Brand Pill -->
+      <rect x="682" y="0" width="218" height="62" rx="12" fill="#251908" stroke="#f59e0b" stroke-width="1.5"/>
+      <rect x="682" y="0" width="218" height="4" rx="2" fill="#f59e0b"/>
+      <g transform="translate(712, 31)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+          <circle r="11" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4 3"/>
+          <circle r="5" fill="#251908" stroke="#f59e0b" stroke-width="2"/>
+        </g>
+      </g>
+      <circle cx="884" cy="18" r="3.5" fill="#f59e0b">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite"/>
       </circle>
-      <text x="716" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fef3c7">MECH &amp; PHYSICS R&amp;D</text>
-      <text x="716" y="36" font-family="Consolas, monospace" font-size="10.5" fill="#fcd34d">VTU B.E. · Coupled PDEs</text>
+      <text x="734" y="29" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fef3c7">MECH &amp; STEM R&amp;D</text>
+      <text x="734" y="47" font-family="Consolas, monospace" font-size="10.5" fill="#fcd34d">VTU B.E. · FMEA · PDEs</text>
     </g>
+
+    <!-- Bottom live metric strip -->
+    <text x="52" y="302" font-family="Consolas, monospace" font-size="11.5" fill="#64748b">BENGALURU, INDIA  |  5+ YEARS EXPERIENCE  |  45+ TERMINAL BENCH ENVS  |  50+ DOCKER/HARBOR SANDBOXES  |  63+ UPSTREAM TBENCH-AI PRs</text>
   </g>
 
-  <rect x="1.5" y="1.5" width="1197" height="307" rx="20" fill="none" stroke="url(#borderGlow)" stroke-width="2" stroke-opacity="0.75"/>
+  <rect x="1.5" y="1.5" width="1197" height="327" rx="20" fill="none" stroke="url(#borderGlow)" stroke-width="2" stroke-opacity="0.8"/>
 </svg>
